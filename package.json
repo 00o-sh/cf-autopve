@@ -19,9 +19,9 @@
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261125.1",
     "esbuild": "0.28.2",
-    "miniflare": "5.20261123.1-beta",
+    "miniflare": "5.20261217.1",
     "typescript": "7.0.2",
-    "wrangler": "4.168.0"
+    "wrangler": "4.177.0"
   },
   "dependencies": {
     "smol-toml": "1.9.1"
@@ -29,5 +29,8 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "npm@12.2.3"
+  "packageManager": "npm@12.2.3",
+  "overrides": {
+    "mime-types": "npm:@unabandoned/mime-types@^4.0.0"
+  }
 }
